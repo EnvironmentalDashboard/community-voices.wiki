@@ -11,3 +11,9 @@ This layer of the application is responsible for
 The API is responsible for interfacing with 
 
 ## Website
+
+Patterns Used
+=====================
+TODO:
+* Mappers & Mapper Factories
+* others?
